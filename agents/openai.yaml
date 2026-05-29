@@ -1,0 +1,4 @@
+interface:
+  display_name: "方比比视频号数据复盘"
+  short_description: "复盘方比比视频号爆款归因并生成下一条内容拍法建议方案"
+  default_prompt: "Use $wechat-channel-content-analysis to analyze Fangbibi WeChat Channels data and decide why it worked, why it failed, and what to shoot next."
